@@ -250,7 +250,7 @@ Use the person's PPP and RepoSense page to evaluate the effort.
 
 **Correct `severity.*` boosts marks!**{.text-success}
 
-If the eventual `severity.*` of the bug matches the value you chose initially and the bug is either `response.Accepted` or `response.NotInScope`, the bug will earn higher marks (indicative: 15-20% more) than otherwise. So, aim to choose the correct severity as much as possible.
+If the eventual `severity.*` of the bug is not lower than the value you chose initially and the bug is either `response.Accepted` or `response.NotInScope`, the bug will earn higher marks (indicative: 15-20% more) than otherwise. So, aim to choose the correct severity as much as possible.
 </box>
 
 ****Procedure:****
@@ -542,7 +542,7 @@ Duplicate2 <-- Duplicate3: "sub-issue of"
 
 <div class="indented">
 
-{{ icon_important_big_red }} Within 24 hours of the end of Phase 2, comments will be added to the bug reports in the same issue tracker where you reported bugs, to indicate the response each received from the receiving team. But wait till we announce the start of the _Tester Response Phase_ before you start responding to them.
+{{ icon_important_big_red }} Within 24 hours of the end of Phase 2, comments will be added to the bug reports in the same issue tracker where you reported bugs, to indicate the response each received from the dev team. But wait till we announce the start of the _Tester Response Phase_ before you start responding to them.
 </div>
 
 ==**Deadline:** {{ get_date(date_w13_start if pe_week == "13" else date_w12_start, 11) }}==. Strongly recommended to ==**finish early, by 6pm**== on that day (reason: we will be sending out a status update email at 6pm -- if there are any discrepancies, you can still rectify them before the hard deadline).
@@ -567,7 +567,7 @@ However, ==if the dev team's argument is not too far from 'reasonable', it may b
   * you have no objections to the actions taken by the dev team on it, w.r.t. (a), (b), (c)
   * the bug was not selected to send to the dev team in the first place.
 
-* When the phase has been announced as open, go to your PE bug reporting issue tracker. Then, for each issue, check the comment posted by our script, informing you of the team's response. If there are any aspects for which we can consider your objections, they will be listed under the heading **Aspects You Can Object To:**
+* When the phase has been announced as open, go to your PE bug reporting issue tracker. Then, for each issue, check the comment posted by our script, informing you of the team's response. If there are any aspects that you are allowed to object to, they will be listed under the heading **Aspects You Can Object To:**
   * **If the team has downgraded the severity**, and you agree with the downgrade, no action needed. If you disagree, explain your objection using exactly one comment, starting with the line `# S` (<kbd>#</kbd><kbd> space </kbd><kbd>S</kbd>) e.g.,
     ```markdown
     # S
@@ -646,12 +646,12 @@ Here are the possibilities:
 
  Dev choice | Tester reaction | Teacher decision | Dev accuracy  | Tester accuracy
 ------------|---------------|---------------------|--------------------|--------------------
-Accepted    |               |                     | {{ up }}           | {{ up }}
+Accepted    |               |                     | no effect          | {{ up }}
 Not accepted| agreed        |                     | {{ up }}           | no effect
 Not accepted| disagreed     | Accepted            | {{ down }}         | {{ up }}
 Not accepted| disagreed     | Not accepted        | {{ up }}           | {{ down }}
 
- <span class="badge rounded-pill bg-warning text-dark">Caution:</span> **Accuracy of objections affects marks.** So, don't be tempted to contest every severity downgrade, thinking that there is 'no harm trying'. Unsuccessful objections lowers your accuracy, and consequently, your marks.
+ <span class="badge rounded-pill bg-warning text-dark">Caution:</span> **Accuracy of objections affects marks.** So, don't be tempted to contest every severity downgrade, thinking that there is 'no harm trying'. Unreasonable objections are penalized.
 
 {{ icon_info }} Dev accuracy is calculated individually (not per team), based on assignees.
 </div>

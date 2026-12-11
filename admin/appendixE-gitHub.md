@@ -187,15 +187,21 @@ We recommend you configure the issue tracker of the tP team repo as follows:
 <div id="bug-severity">
 <box>
 
-**Bug Severity** labels:
+**Bug Severity**: Decide based on the following factors:
+
+* **Frequency** i.e., how often the problem happens.
+* **Impact** i.e., how much damage the bug causes.
+* **Cohort** i.e., the portion of the users affected.
+* In addition, factor in the impact on the product's **credibility** i.e., how it causes users to doubt the quality of the product. %%{{ label_example }} obvious and visible bugs hurt the product's credibility more%%.
+
+**`severity.*` labels:** The explanation given are reference examples only.
+
 * `severity.VeryLow` : A flaw that is purely cosmetic and does not affect usage e.g., typo/spacing/layout/color/font issues in the docs or the UI.
   ==Only cosmetic problems should have this label==.
 * `severity.Low` : A flaw that is unlikely to affect normal operations of the product. Appears only in very rare situations and causes only a minor inconvenience.
 * `severity.Medium` : A flaw that causes occasional inconvenience to some users, but they can continue to use the product.
 * `severity.High` : A flaw that affects most users and causes major problems for them, i.e., only problems that make the product ==almost unusable for most users== should have this label.
 
-{{ icon_info }} **You may consider the impact on the product's credibility**, in addition to the impact on the user, when deciding the severity level.<br>
- %%{{ label_example }} obvious and visible bugs hurt the product's credibility more%%.<br>
 {{ icon_info }} **When determining severity of documentation bugs**, replace _user_ with _reader_<br>
  %%{{ label_example }} when deciding severity of DG bugs, consider the impact of the bug on developers reading the DG%%.
 

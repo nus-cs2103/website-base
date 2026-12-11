@@ -229,8 +229,8 @@ The following exam resources will be **available from the start of week 13**.
         you attempt the practice exam, to get its full benefit.<br>
       * Do the mock exam (to get used to the software and question structure) before the practice exam.
   * Where to find it: on Examplify.
-    * Part 1: Password `Hello123`  (Resume code: `7684AE`)
-    * Part 2: Password `Hello123`  (Resume code: TBD)
+    * Part 1: Password `Hello123`  (Resume code: `A1D1CD`)
+    * Part 2: Password `Hello123`  (Resume code: `71C717`)
   * Model answers will be available on {{ handouts_link }}.
 
 <box type="warning" header="CAVEAT about difficulty level of the practice exam" seamless>
